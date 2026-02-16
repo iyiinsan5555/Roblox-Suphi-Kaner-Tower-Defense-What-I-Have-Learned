@@ -1,0 +1,15 @@
+Video Link: https://www.youtube.com/watch?v=UamdKI7k4Mw
+
+
+It was a unique experience since he used "Deterministic Game Development".
+It was kinda weird and unique. I have never done anything like that.
+
+First of all, he used a module loader.
+For client side he created a script which its RunContext is "Client".
+A script thats RunContext is client differs from LocalScript. Roblox suggest this method
+rather than creating a LocalScript. Why? Because it can (it can run anywhere) also run in workspace, ReplicatedStorage,
+ReplicatedFirst etc. But a LocalScript can only run in StarterGui, StarterPlayer etc.
+
+Basicly a script with "Client" RunContext is modern LocalScript.
+
+For server side module user, as I guessed he used ServerStorage. But ServerScriptService is also usable.
