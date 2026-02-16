@@ -24,7 +24,8 @@ Secondly, he used Object Orientated Programming (OOP) paradigm very well.
 Every module loader had Classes and Objects.
 
 Thirdly, he used a "Task Scheduler" to sync everything between server and client. It shows
-how professional he is. I have to learn more about Task Scheduler because I really liked the way he uses it.
+how professional he is.
+---==I have to learn more about Task Scheduler because I really liked the way he uses it.==---
 
 Basicly, Task Scheduler runs the game in "game loops". Every "game loop" his code executes a determined code.
 Why do I need to use a Task Scheduler in my game?
