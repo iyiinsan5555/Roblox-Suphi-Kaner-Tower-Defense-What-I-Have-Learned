@@ -13,3 +13,32 @@ ReplicatedFirst etc. But a LocalScript can only run in StarterGui, StarterPlayer
 Basicly a script with "Client" RunContext is modern LocalScript.
 
 For server side module user, as I guessed he used ServerStorage. But ServerScriptService is also usable.
+To run a script inside of ServerStorage you must set its RunContext to "Server". "Legacy" RunContext is not
+going to run the code inside of ServerStorage.
+
+I also really liked the way he used Module Loaders. He used "shared" really well.
+He reqiured every module and assigned them into shared table.
+If you do not know what is "shared". It is a table shared between all code running at the same execution context level.
+
+Secondly, he used Object Orientated Programming (OOP) paradigm very well.
+Every module loader had Classes and Objects.
+
+Thirdly, he used a "Task Scheduler" to sync everything between server and client. It shows
+how professional he is. I have to learn more about Task Scheduler because I really liked the way he uses it.
+
+Basicly, Task Scheduler runs the game in "game loops". Every "game loop" his code executes a determined code.
+Why do I need to use a Task Scheduler in my game?
+If your game is too complex, a task scheduler makes it easy to control looped tasks.
+For example, in Arsenals private there is a setting called time multiplier. If you use a task scheduler
+you can easily manipulate the time in looped and scheduled events.
+A task scheduler also increases controllability and synchronization between the client and server.
+
+Note: He made his custom signal module. I find it useless since there is already created ones by community.
+But creating his custom one made it easier to control and edit his custom signals.
+
+Fourtly, he used a table of cframes to create path.
+First I though it was pointless. Why whould I move characters in every heartbeat by small amount? There is
+already a method :MoveTo() in humanoid. Then I realized Suphi's method is way more better in performance and control.
+I am sorry for my prejudices 😔.
+
+In conculusion, I learned a lot from Suphi. I am really thankful and greatful for you content Suphi!
